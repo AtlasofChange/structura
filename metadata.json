@@ -1,0 +1,5 @@
+{
+  "name": "Structura 3D Viewer",
+  "description": "A professional 3D OBJ viewer designed for architectural visualization and future slicing capabilities. Features a high-performance React Three Fiber rendering engine.",
+  "requestFramePermissions": []
+}
